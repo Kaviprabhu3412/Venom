@@ -2,7 +2,7 @@
 # ╔══════════════════════════════════════════════════════════════════════════════╗
 # ║  V E N O M  —  Vulnerability Enumeration & Network Operations Monitor       ║
 # ║  Elite Recon & Penetration Testing Automation Framework                     ║
-# ║  Version 5.2  |  Cross-Platform  |  Built on KAVI v3/v4 Foundation          ║
+# ║  Elite Edition  |  Be the 1%  |  Developed by Kavi                          ║
 # ╚══════════════════════════════════════════════════════════════════════════════╝
 #
 #  USAGE  : python3 venom.py <target-domain>
@@ -64,7 +64,7 @@ console = Console()
 # ══════════════════════════════════════════════════════════════════════════════
 VERSION      = "5.2"
 TOOL_NAME    = "VENOM"
-CODENAME     = "Elite Edition"
+CODENAME     = "Recon Framework"
 TOTAL_STEPS  = 20
 DEFAULT_TIMEOUT = 30
 NMAP_TIMEOUT    = 300
@@ -145,7 +145,7 @@ HACKER_QUOTES = [
     '"Know your enemy, know yourself; in a hundred battles, you will never be in peril." — Sun Tzu',
     '"Every system has a vulnerability. Find it before someone else does." — Unknown',
     '"Security is always excessive until it is not enough." — Robbie Sinclair',
-    '"The snake does not announce its presence. Neither should a great pentester." — Unknown',
+    '"The snake does not announce its presence. Neither should a great pentester." — kavi',
     '"In the digital jungle, the silent hunter wins." — VENOM',
     '"There are only two types of networks: compromised and undetected." — Unknown',
     '"Hackers are breaking systems for profit. Before, it was intellectual curiosity." — Kevin Mitnick',
@@ -324,40 +324,58 @@ def safe_filename(url: str) -> str:
 #  TERMINAL UI
 # ══════════════════════════════════════════════════════════════════════════════
 VENOM_ASCII = r"""
-   ██╗   ██╗███████╗███╗   ██╗ ██████╗ ███╗   ███╗
-   ██║   ██║██╔════╝████╗  ██║██╔═══██╗████╗ ████║
-   ██║   ██║█████╗  ██╔██╗ ██║██║   ██║██╔████╔██║
-   ╚██╗ ██╔╝██╔══╝  ██║╚██╗██║██║   ██║██║╚██╔╝██║
-    ╚████╔╝ ███████╗██║ ╚████║╚██████╔╝██║ ╚═╝ ██║
-     ╚═══╝  ╚══════╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝     ╚═╝"""
+  ██╗   ██╗███████╗███╗   ██╗  ██████╗ ███╗   ███╗
+  ██║   ██║██╔════╝████╗  ██║ ██╔═══██╗████╗ ████║
+  ██║   ██║█████╗  ██╔██╗ ██║ ██║   ██║██╔████╔██║
+  ╚██╗ ██╔╝██╔══╝  ██║╚██╗██║ ██║   ██║██║╚██╔╝██║
+   ╚████╔╝ ███████╗██║ ╚████║ ╚██████╔╝██║ ╚═╝ ██║
+    ╚═══╝  ╚══════╝╚═╝  ╚═══╝  ╚═════╝ ╚═╝     ╚═╝
+  ════════════════════════════════════════════════════
+  ░▒▓█  ELITE PENTESTING AUTOMATION FRAMEWORK  █▓▒░"""
 
 VENOM_SNAKE = r"""
-                     _,.----._
-               ,-'"           "'-,
-            ,-'    .-""-.        '-.
-           /   ,-'"      "'-,       \
-          /  ,'  /\  /\  ___  '.     |
-         /  /   ( o)(o)|VENOM|  \    |
-        |  |    |  ☠  ☠  |    |    |
-        |  |    \  {v5.2} /    |    |
-        |  |     '------'      |    |
-         \  \      ______      /   /
-          \  '.             ,-'   ,'
-           '-. "'-,______,-'"  ,-'
-              '-,          _,-'"
-                 "'-,,,,,-'"
-                    | | |
-                   /   |  \
-                  /    |   \
-           ~~~~~~~~~~~~~~~~~~~~~~"""
+
+
+
+                   @@           #########    ###   ###
+                 @@    %%  ##########  ########@##########
+               @@@  %#% %%%%%%%####  #####%##@@@####@
+              @@  %%%% %%%%%%%%#### ####%###@  @###%%#-:%+
+            @@@ @@%%%%%%%%%%%%%%%% #######%@  @%##@@@@@%%%=*+
+            @@ @@@%%%%%%%%%%%%%######%###@    @######%% @@%%%-*
+           @@@@@@@%%%%%%%%%@ #####%####%@    @####%@@@%%% @@@%%%+
+           @@@@@ @@%%%%%%@@%####@####%@     @@%%%@%%%%% @@%% @@%%%
+         @@@@@@@@ @@%%%@@@##%@%@%%@%@      @@%%%%%%%%%%%%%%    @@%%
+        @@@@@@@@@@ @%%@ @#@.-%%%@%@        @%%%%%%%%@@@@@%%%%%  @@%%
+        @@@@@@@@@@@@@%@@#% @%%%%@@        @%%@@%%%@@     @@@%%%%%@@%%
+        @@@@@@@@ @@@@@@@@.@+@%%@         @@%%%%%@@           @@%%%@@%%
+        @@ @@@@@@%@@@@@@ @@%%@@         @@%%@@%%@              @@%%@@%
+        @@@  @@@@-@@@@@%%@%@@        @@@%%@* @%%@                @@%@%%
+         @@   @@@*@@@@@@@@@@      @@%%%%@: #%@@@@                  @%@@
+         @@@    @@@@@@@@@      @@@@@@   @@%%@.@@@                   @%@
+           @@@@@@ @@@@@ @@@@@@@@@@@   @@@@@@.@@                     @@@
+            @@@%@@@@@@@@@@.@@@@@@@     @@@@.@@                       @@
+            @@@@.@@@@@@@@#@@@@@@@    @@@@@@@@@                       @@
+            @@@@@*@@@@@@@@@@@@@@@  @@@@@@@@@@@                       @@
+            @@@@@@@@@@@@@@@@@@@    @@@@@  @@@                        @@
+               @@@@@@@@@@@@@@@@  @ @@@@@ @@@                        @@
+               @@@@@@@@@@@@@ @@  @@@@@@@@@                          @@
+                 @ @@@@@ @@@ @@@@@@@@ @ @@                         @@
+                 @ @@ @@  @   @@@@@@   @@                         @@
+                     @     @@@@@@@@   @                          @@
+                   @@@@@  @@@@@@@@@                            @@
+                    @@@@@@@@@@@@@@                           @
+                     @@@@@@@@@@@@@
+                       @@@@@@@@
+"""
 
 def print_banner() -> None:
     os.system("clear" if os.name == "posix" else "cls")
     console.print(f"[bold green]{VENOM_ASCII}[/]")
-    console.print(f"[bold magenta]{VENOM_SNAKE}[/]")
+    console.print(f"[bold green]{VENOM_SNAKE}[/]")
     console.print("")
     console.print("   [bold white]Vulnerability Enumeration & Network Operations Monitor[/]")
-    console.print("   [dim]Built on KAVI Foundation  ·  v5.2 Elite Edition  ·  Cross-Platform[/]")
+    console.print("   [dim]Developed by Kavi  ·  Authorized use only[/]")
     console.print(f"   [bold magenta]{'═' * 76}[/]")
     console.print("")
 
@@ -368,19 +386,66 @@ def print_quote() -> None:
 def print_preflight() -> None:
     console.print("   [bold white]🔧  PRE-FLIGHT TOOL CHECK[/]")
     console.print(f"   [dim]{'─' * 76}[/]")
-    t = Table(box=box.SIMPLE, show_header=True, header_style="bold cyan", expand=False)
-    t.add_column("TOOL",    width=22)
-    t.add_column("STATUS",  width=12)
-    t.add_column("PURPOSE", style="dim", width=46)
+    t = Table(box=box.ROUNDED, show_header=True, header_style="bold cyan", expand=False,
+              min_width=60, pad_edge=True)
+    t.add_column("TOOL",    width=16, no_wrap=True)
+    t.add_column("STATUS",  width=12, no_wrap=True)
+    t.add_column("PURPOSE", style="dim", width=46, no_wrap=False)
     ok = miss = 0
+    missing_tools = []
     for tool, purpose in TOOLS.items():
-        if tool_exists(tool):
-            t.add_row(f"[bold green]{tool}[/]", "[bold green]READY ✔[/]", purpose); ok += 1
+        if tool in ("subfinder","httpx","nuclei","katana","dalfox","waybackurls","gau","assetfinder","amass"):
+            install_cmd = f"go install github.com/projectdiscovery/{tool}/...@latest"
+        elif tool == "wpscan":
+            install_cmd = "gem install wpscan"
+        elif tool == "testssl.sh":
+            install_cmd = "git clone https://github.com/drwetter/testssl.sh"
         else:
-            t.add_row(f"[dim]{tool}[/]",       "[yellow]MISSING[/]",  purpose); miss += 1
+            install_cmd = f"sudo apt install {tool}"
+        if tool_exists(tool):
+            t.add_row(f"[bold green]{tool}[/]", "[bold green]READY ✔[/]", purpose)
+            ok += 1
+        else:
+            t.add_row(f"[dim]{tool}[/]", "[yellow]MISSING[/]", purpose)
+            miss += 1
+            missing_tools.append((tool, install_cmd))
     console.print(t)
-    console.print(f"   [bold green]{ok} tools ready[/]   [yellow]{miss} missing[/]   [dim](missing tools are skipped gracefully)[/]")
+    console.print(f"   [bold green]{ok} tools ready[/]   [yellow]{miss} missing[/]")
     console.print("")
+
+    if missing_tools:
+        console.print(f"   [bold yellow]⚠  {miss} tool(s) are missing and will be skipped during scan.[/]")
+        console.print("")
+        console.print(f"   [bold cyan]→  Install missing tools now before scanning?[/]")
+        console.print(f"   [dim]   [I] Install now    [S] Skip and continue    [L] Show install commands[/]")
+        console.print("")
+        try:
+            choice = input("   Select [I/S/L]: ").strip().upper()
+        except (EOFError, KeyboardInterrupt):
+            choice = "S"
+
+        if choice == "I":
+            console.print(f"\n   [bold green]Installing missing tools...[/]")
+            for tool, install_cmd in missing_tools:
+                console.print(f"   [bold cyan]→[/]  Installing [bold white]{tool}[/] ...")
+                console.print(f"   [dim]   $ {install_cmd}[/]")
+                try:
+                    parts = install_cmd.split()
+                    result = subprocess.run(parts, capture_output=True, text=True, timeout=120)
+                    if result.returncode == 0:
+                        console.print(f"   [bold green][✔][/]  {tool} installed successfully")
+                    else:
+                        console.print(f"   [bold red][✘][/]  {tool} install failed — skipping")
+                except Exception as e:
+                    console.print(f"   [bold red][✘][/]  {tool} install error: {e} — skipping")
+            console.print(f"\n   [bold green]Tool installation complete. Continuing scan...[/]\n")
+        elif choice == "L":
+            console.print(f"\n   [bold yellow]  Install commands for missing tools:[/]")
+            for tool, install_cmd in missing_tools:
+                console.print(f"   [dim]   {tool}:[/]  [cyan]{install_cmd}[/]")
+            console.print(f"\n   [bold cyan]  Continuing scan with available tools...[/]\n")
+        else:
+            console.print(f"\n   [bold cyan]  Continuing with available tools...[/]\n")
 
 def step_header(ctx: ScanState, title: str, icon: str = "◈") -> None:
     ctx.step += 1
@@ -559,10 +624,15 @@ def mod_dns(ctx: ScanState) -> None:
     dns_out = ctx.f("dns_records.txt")
     results = []
 
+    # Write domain header first
+    results.append(f"=== TARGET DOMAIN ===\n{ctx.target}")
+
     for rtype in ["A", "AAAA", "MX", "NS", "TXT", "SOA", "CNAME"]:
         ok, out = run_cmd(f"dig-{rtype}", ["dig", "+short", ctx.target, rtype], timeout=15)
         if ok and out.strip():
-            results.append(f"=== {rtype} ===\n{out.strip()}")
+            # For A records extract clean IPs/names line by line
+            clean_lines = [l.strip() for l in out.strip().splitlines() if l.strip()]
+            results.append(f"=== {rtype} ===\n" + "\n".join(clean_lines))
             _log_ok(f"{rtype} records: {out.strip()[:60]}")
 
     # Zone transfer attempt
@@ -654,9 +724,19 @@ def mod_subdomains(ctx: ScanState) -> None:
         all_subs = set()
         for f in sub_files:
             all_subs.update(l.strip() for l in f.read_text(encoding="utf-8", errors="replace").splitlines() if l.strip())
-        ctx.f("subdomains.txt").write_text("\n".join(sorted(all_subs)), encoding="utf-8")
+
+        # Resolve each subdomain to IP via nslookup and write annotated output
+        _log_info("Resolving subdomains to IP addresses ...")
+        resolved_lines = []
+        for sub in sorted(all_subs):
+            try:
+                ip = socket.gethostbyname(sub)
+                resolved_lines.append(f"{sub:<50}  {ip}")
+            except Exception:
+                resolved_lines.append(f"{sub:<50}  (unresolved)")
+        ctx.f("subdomains.txt").write_text("\n".join(resolved_lines), encoding="utf-8")
         ctx.sub_count = len(all_subs)
-        _log_venom(f"{ctx.sub_count} unique subdomains found after deduplication")
+        _log_venom(f"{ctx.sub_count} unique subdomains found and resolved")
 
         for pattern in SENSITIVE_SUB_PATTERNS:
             matches = [s for s in all_subs if pattern in s.lower()]
@@ -681,7 +761,12 @@ def mod_live_hosts(ctx: ScanState) -> None:
 
     all_hosts = set()
     subs_text = ctx.read("subdomains.txt")
-    all_hosts.update(l.strip() for l in subs_text.splitlines() if l.strip())
+    for line in subs_text.splitlines():
+        if line.strip():
+            # subdomains.txt may contain "subdomain  IP" — take the first token
+            host = line.split()[0]
+            if host:
+                all_hosts.add(host)
     all_hosts.add(ctx.target)
     ctx.f("all_hosts.txt").write_text("\n".join(sorted(all_hosts)), encoding="utf-8")
 
@@ -700,8 +785,21 @@ def mod_live_hosts(ctx: ScanState) -> None:
             _log_warn(f"{fivex} hosts returning 5xx server errors")
             res.add("HIGH", f"{fivex} hosts with 5xx errors", "Potential misconfiguration or instability")
 
-        lines_live = [l.split()[0] for l in live_raw.splitlines() if l.strip()]
+        # Extract only the URL (first token) from each httpx line
+        lines_live = []
+        for l in live_raw.splitlines():
+            if l.strip():
+                token = l.split()[0]
+                if token.startswith("http"):
+                    lines_live.append(token)
+        # Always include the base target URL
+        base_url = f"https://{ctx.target}"
+        if base_url not in lines_live:
+            lines_live.insert(0, base_url)
         ctx.f("live.txt").write_text("\n".join(lines_live), encoding="utf-8")
+        if not lines_live:
+            ctx.f("live.txt").write_text(base_url, encoding="utf-8")
+            ctx.live_count = 1
     else:
         fallback = [f"https://{h}" for h in all_hosts]
         ctx.f("live.txt").write_text("\n".join(fallback), encoding="utf-8")
@@ -918,6 +1016,8 @@ def mod_headers(ctx: ScanState) -> None:
 
     _log_info("Fetching and auditing HTTP response headers ...")
     live = ctx.read("live.txt").splitlines()
+    if not live:
+        live = [f"https://{ctx.target}"]
     all_headers = []
     for url in live[:5]:
         if not url.strip(): continue
@@ -927,7 +1027,8 @@ def mod_headers(ctx: ScanState) -> None:
         if ok and out:
             all_headers.append(f"=== {url} ===\n{out}\n")
 
-    ctx.f("headers.txt").write_text("\n".join(all_headers), encoding="utf-8")
+    # Always write headers.txt even if empty
+    ctx.f("headers.txt").write_text("\n".join(all_headers) if all_headers else f"# No headers captured for {ctx.target}\n", encoding="utf-8")
     hdrs_combined = "\n".join(all_headers)
 
     security_headers = {
@@ -982,11 +1083,21 @@ def mod_crawler(ctx: ScanState) -> None:
     ctx.f("katana_urls.txt").write_text("", encoding="utf-8")
     if require_tool(ctx, "katana"):
         _log_info("Crawling (depth 3, JS parsing enabled) ...")
-        run_cmd("katana",
-                ["katana", "-list", str(ctx.f("live.txt")),
-                 "-d", "3", "-jc", "-jsl", "-silent",
-                 "-o", str(ctx.f("katana_urls.txt"))],
-                timeout=300)
+        # Use -u for single URL if live.txt might be empty/missing
+        live_urls = [l.strip() for l in ctx.read("live.txt").splitlines() if l.strip()]
+        if not live_urls:
+            live_urls = [f"https://{ctx.target}"]
+            ctx.f("live.txt").write_text(live_urls[0], encoding="utf-8")
+        all_crawled = []
+        for url in live_urls[:5]:
+            ok, out = run_cmd("katana",
+                    ["katana", "-u", url,
+                     "-d", "3", "-jc", "-jsl", "-silent"],
+                    timeout=300)
+            if ok and out:
+                all_crawled.extend([l.strip() for l in out.splitlines() if l.strip()])
+        if all_crawled:
+            ctx.f("katana_urls.txt").write_text("\n".join(sorted(set(all_crawled))), encoding="utf-8")
         ctx.url_count = ctx.count_lines("katana_urls.txt")
         _log_ok(f"{ctx.url_count} URLs crawled and mapped")
 
@@ -1107,7 +1218,7 @@ def mod_osint(ctx: ScanState) -> None:
                 res.add("HIGH", f"Sensitive data in historical URLs: '{juicy}'",
                         f"{cnt} archived URLs contain this pattern — data may be exposed")
     else:
-        ctx.f("historical_urls.txt").write_text("", encoding="utf-8")
+        ctx.f("historical_urls.txt").write_text(f"# No historical URLs found for {ctx.target}\n", encoding="utf-8")
 
     res.elapsed = time.time() - t0
     res.notes   = f"{ctx.hist_count} archived URLs collected from public OSINT sources."
@@ -1162,7 +1273,7 @@ def mod_nuclei(ctx: ScanState) -> None:
     res = ModuleResult("Nuclei", command="nuclei -severity low,medium,high,critical")
     t0  = time.time()
 
-    ctx.f("nuclei.txt").write_text("", encoding="utf-8")
+    ctx.f("nuclei.txt").write_text(f"# Nuclei scan for {ctx.target}\n", encoding="utf-8")
     if not require_tool(ctx, "nuclei"):
         res.notes = "nuclei not found — CVE scan skipped"
         res.elapsed = time.time() - t0
@@ -1171,6 +1282,11 @@ def mod_nuclei(ctx: ScanState) -> None:
 
     _log_info("Updating Nuclei templates ...")
     run_cmd("nuclei-update", ["nuclei", "-update-templates", "-silent"], timeout=60)
+
+    live_urls = [l.strip() for l in ctx.read("live.txt").splitlines() if l.strip()]
+    if not live_urls:
+        live_urls = [f"https://{ctx.target}"]
+        ctx.f("live.txt").write_text(live_urls[0], encoding="utf-8")
 
     _log_info("Scanning with all severity levels ...")
     run_cmd("nuclei-scan",
@@ -1489,7 +1605,7 @@ def print_final_report(ctx: ScanState) -> None:
 
     console.print(f"\n   [bold magenta]{'═' * 76}[/]")
     console.print(f"   [bold white on magenta]  🐍  VENOM  —  VULNERABILITY ASSESSMENT FINAL REPORT  🐍  [/]")
-    console.print(f"   [dim]VENOM v{VERSION} Elite Edition  |  {CODENAME}  |  KAVI v3/v4 Foundation[/]\n")
+    console.print("")
 
     # Scan overview
     console.print("   [bold white]◉  SCAN OVERVIEW[/]")
@@ -1549,12 +1665,13 @@ def print_final_report(ctx: ScanState) -> None:
     # Module results table
     console.print("   [bold white]◉  MODULE RESULTS[/]")
     console.print(f"   [dim]{'─' * 76}[/]")
-    mt = Table(box=box.SIMPLE, header_style="bold cyan", show_header=True, border_style="dim")
-    mt.add_column("MODULE",   width=20)
-    mt.add_column("SEVERITY", width=12)
-    mt.add_column("FINDINGS", width=10)
-    mt.add_column("TIME",     width=8)
-    mt.add_column("COMMAND",  width=28, style="dim")
+    mt = Table(box=box.ROUNDED, header_style="bold cyan", show_header=True,
+               border_style="dim", expand=False, pad_edge=True)
+    mt.add_column("MODULE",   width=18, no_wrap=True)
+    mt.add_column("SEVERITY", width=10, no_wrap=True)
+    mt.add_column("FINDINGS", width=9,  no_wrap=True)
+    mt.add_column("TIME",     width=8,  no_wrap=True)
+    mt.add_column("COMMAND",  width=30, style="dim", no_wrap=False)
     sev_cols = {"CRITICAL":"bold red","HIGH":"bold yellow","MEDIUM":"bold cyan",
                 "LOW":"bold blue","INFO":"dim","CLEAN":"bold green"}
     sev_icons= {"CRITICAL":"☠","HIGH":"⚠","MEDIUM":"●","LOW":"·","INFO":"ℹ","CLEAN":"✔"}
@@ -1562,7 +1679,7 @@ def print_final_report(ctx: ScanState) -> None:
         col  = sev_cols.get(res.severity, "white")
         icon = sev_icons.get(res.severity, "?")
         mt.add_row(f"[{col}]{icon} {name}[/]", f"[{col}]{res.severity}[/]",
-                   str(res.total), f"{res.elapsed:.1f}s", res.command[:28])
+                   str(res.total), f"{res.elapsed:.1f}s", res.command[:30])
     console.print(mt)
     console.print("")
 
@@ -1570,16 +1687,17 @@ def print_final_report(ctx: ScanState) -> None:
     if ctx.open_port_details:
         console.print("   [bold white]◉  OPEN PORTS DETAIL[/]")
         console.print(f"   [dim]{'─' * 76}[/]")
-        pt = Table(box=box.SIMPLE, header_style="bold cyan", show_header=True)
-        pt.add_column("PORT",    width=8)
-        pt.add_column("SERVICE", width=16)
-        pt.add_column("RISK",    width=10)
-        pt.add_column("DETAIL",  width=50)
+        pt = Table(box=box.ROUNDED, header_style="bold cyan", show_header=True,
+                   pad_edge=True, expand=False)
+        pt.add_column("PORT",    width=7,  no_wrap=True)
+        pt.add_column("SERVICE", width=14, no_wrap=True)
+        pt.add_column("RISK",    width=10, no_wrap=True)
+        pt.add_column("DETAIL",  width=52, no_wrap=False)
         for p in sorted(ctx.open_port_details, key=lambda x: x.get("port", 0)):
             rcol = {"CRITICAL":"bold red","HIGH":"bold yellow","MEDIUM":"bold cyan",
                     "LOW":"bold blue","INFO":"dim"}.get(p["risk"], "white")
             pt.add_row(str(p["port"]), p["name"],
-                       f"[{rcol}]{p['risk']}[/]", p["desc"][:50])
+                       f"[{rcol}]{p['risk']}[/]", p["desc"][:52])
         console.print(pt)
         console.print("")
 
@@ -1587,8 +1705,20 @@ def print_final_report(ctx: ScanState) -> None:
     if ctx.skipped:
         console.print("   [bold white]◉  MISSING TOOLS (install for full coverage)[/]")
         console.print(f"   [dim]{'─' * 76}[/]")
+        mt2 = Table(box=box.ROUNDED, show_header=True, header_style="bold cyan", expand=False)
+        mt2.add_column("TOOL",        width=18, no_wrap=True)
+        mt2.add_column("INSTALL CMD", width=58, style="dim", no_wrap=False)
         for tool in ctx.skipped:
-            console.print(f"   [yellow]{tool:<22}[/]  [dim]sudo apt install {tool} (or go install ...)[/]")
+            if tool in ("subfinder","httpx","nuclei","katana","dalfox","waybackurls","gau","assetfinder","amass"):
+                icmd = f"go install github.com/projectdiscovery/{tool}/...@latest"
+            elif tool == "wpscan":
+                icmd = "gem install wpscan"
+            elif tool == "testssl.sh":
+                icmd = "git clone https://github.com/drwetter/testssl.sh"
+            else:
+                icmd = f"sudo apt install {tool}"
+            mt2.add_row(f"[yellow]{tool}[/]", icmd)
+        console.print(mt2)
         console.print("")
 
     # Errors
@@ -1599,6 +1729,17 @@ def print_final_report(ctx: ScanState) -> None:
             console.print(f"   [bold red][{i:02d}][/]  [yellow]{err}[/]")
         console.print("")
 
+    # Final summary paragraph
+    total_f = ctx.total_crit + ctx.total_high + ctx.total_med + ctx.total_low + ctx.total_info
+    console.print("   [bold white]◉  SCAN SUMMARY[/]")
+    console.print(f"   [dim]{'─' * 76}[/]")
+    console.print(f"   [bold cyan]Target:[/]  [white]{ctx.target}[/]  →  IP: [cyan]{_get_target_ip(ctx.target)}[/]")
+    console.print(f"   [bold cyan]Assets:[/]  [green]{ctx.sub_count}[/] subdomains  |  [green]{ctx.live_count}[/] live hosts  |  [green]{ctx.open_ports}[/] open ports  |  [green]{ctx.url_count}[/] URLs")
+    console.print(f"   [bold cyan]Vulns :[/]  [bold red]☠ {ctx.total_crit} Critical[/]  [bold yellow]⚠ {ctx.total_high} High[/]  [bold cyan]● {ctx.total_med} Medium[/]  [bold blue]· {ctx.total_low} Low[/]  [dim]ℹ {ctx.total_info} Info[/]")
+    risk_col2 = {"CRITICAL":"bold red","HIGH":"bold yellow","MEDIUM":"bold cyan","LOW":"bold green"}.get(risk,"white")
+    console.print(f"   [bold cyan]Rating:[/]  [{risk_col2}]{risk}[/]  [{risk_col2}]({total_f} total findings)[/]")
+    console.print(f"   [dim]{'─' * 76}[/]")
+    console.print("")
     console.print(f"   [bold magenta]{'═' * 76}[/]")
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -1613,7 +1754,7 @@ def write_txt_report(ctx: ScanState) -> Path:
     lines = [
         "╔══════════════════════════════════════════════════════════════════════════════╗",
         "║  V E N O M  — Vulnerability Enumeration & Network Operations Monitor         ║",
-        f"║  Automated VAPT Report  |  v{VERSION}  |  {CODENAME}                          ║",
+        f"║  Automated VAPT Report  |  v{VERSION}  |  Developed by Kavi                      ║",
         "╚══════════════════════════════════════════════════════════════════════════════╝",
         "",
         f"  Target     : {ctx.target}",
@@ -1672,7 +1813,8 @@ def write_txt_report(ctx: ScanState) -> Path:
         "",
         "══════════════════════════════════════════════════════════════════════════════",
         '  "The cobra strikes once. Strike where it hurts." — VENOM',
-        f"  VENOM v{VERSION} Elite Edition — scan complete at {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
+        f"  VENOM v{VERSION} — scan complete at {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
+        "  Developed by Kavi  |  For authorized use only",
         "══════════════════════════════════════════════════════════════════════════════",
     ]
     path.write_text("\n".join(lines), encoding="utf-8")
@@ -1711,6 +1853,15 @@ def write_json_report(ctx: ScanState) -> Path:
     return path
 
 # ══════════════════════════════════════════════════════════════════════════════
+#  HELPER — GET TARGET IP
+# ══════════════════════════════════════════════════════════════════════════════
+def _get_target_ip(target: str) -> str:
+    try:
+        return socket.gethostbyname(target)
+    except Exception:
+        return "N/A"
+
+# ══════════════════════════════════════════════════════════════════════════════
 #  HTML REPORT — STUNNING HACKER UI
 # ══════════════════════════════════════════════════════════════════════════════
 def write_html_report(ctx: ScanState) -> Path:
@@ -1723,19 +1874,57 @@ def write_html_report(ctx: ScanState) -> Path:
     sev_ord = {"CRITICAL": 0, "HIGH": 1, "MEDIUM": 2, "LOW": 3, "INFO": 4}
     sorted_findings = sorted(ctx.all_findings, key=lambda f: sev_ord.get(f.severity, 5))
 
+    # Possible attacks per vulnerability type
+    ATTACK_MAP = {
+        "xss":        ["Reflected XSS", "Stored XSS", "DOM XSS", "Cookie theft", "Keylogging", "Phishing redirect"],
+        "sqli":       ["Data exfiltration", "Authentication bypass", "Blind SQLi", "Out-of-band SQLi", "Remote Code Execution via xp_cmdshell"],
+        "ssrf":       ["Internal network pivot", "Cloud metadata exposure (AWS/GCP)", "Port scanning via server", "RCE via internal services"],
+        "lfi":        ["Read /etc/passwd", "Log poisoning → RCE", "SSH key theft", "Source code disclosure"],
+        "redir":      ["Phishing / credential harvest", "OAuth token theft", "Malware delivery redirect"],
+        "cmd":        ["Remote Code Execution", "Reverse shell", "Data exfiltration", "Privilege escalation"],
+        "ftp":        ["Anonymous login", "Credential sniffing", "Bounce attack", "Brute-force"],
+        "telnet":     ["Credential sniffing", "Man-in-the-middle", "Remote code execution"],
+        "ssh":        ["Brute-force", "Key-based compromise", "Lateral movement"],
+        "smb":        ["EternalBlue/WannaCry", "NTLM relay", "Pass-the-hash", "Ransomware delivery"],
+        "rdp":        ["BlueKeep (CVE-2019-0708)", "Brute-force", "Credential capture", "Lateral movement"],
+        "redis":      ["Unauthenticated data read/write", "RCE via CONFIG SET", "SSH key injection"],
+        "mongodb":    ["Unauthenticated data dump", "Ransomware", "Data exfiltration"],
+        "mysql":      ["Data exfiltration", "Brute-force", "Privilege escalation via UDF"],
+        "mssql":      ["xp_cmdshell RCE", "Data exfiltration", "Brute-force", "Linked server pivoting"],
+        "elasticsearch": ["Unauthenticated data read", "RCE via Groovy/script", "Index deletion"],
+        "vnc":        ["Unauthenticated desktop access", "Credential capture", "Data exfiltration"],
+        "spf":        ["Email spoofing", "Phishing", "Business email compromise (BEC)"],
+        "dmarc":      ["Phishing", "Brand impersonation", "BEC attacks"],
+        "zone":       ["Full DNS record disclosure", "Internal network mapping", "Subdomain takeover"],
+        "ssl":        ["Downgrade attack", "BEAST/POODLE", "Certificate forgery", "MitM decryption"],
+        "wordpress":  ["Plugin exploits", "Brute-force wp-login", "XML-RPC abuse", "File inclusion"],
+        "csrf":       ["State-changing action hijack", "Account modification", "Fund transfer abuse"],
+    }
+
+    def get_attacks(finding_title: str, finding_detail: str) -> str:
+        combined = (finding_title + " " + finding_detail).lower()
+        matched = set()
+        for key, attacks in ATTACK_MAP.items():
+            if key in combined:
+                matched.update(attacks)
+        if not matched:
+            return ""
+        items = "".join(f"<span class='atk-tag'>{a}</span>" for a in list(matched)[:5])
+        return f"<div class='attack-list'>{items}</div>"
+
     # Build findings rows
     finding_rows = ""
     for f in sorted_findings:
         sev_cls = f.severity.lower()
         pinfo   = ""
         if f.port:
-            pd = PORT_DETAILS.get(f.port, {})
             pinfo = f"<span class='port-badge'>:{f.port}</span>"
+        attacks = get_attacks(f.title, f.detail)
         finding_rows += f"""
         <tr class='finding-row'>
           <td><span class='badge b-{sev_cls}'>{f.severity}</span></td>
           <td>{f.module}</td>
-          <td>{f.title} {pinfo}</td>
+          <td>{f.title} {pinfo}{attacks}</td>
           <td class='detail-cell'>{f.detail[:120] if f.detail else '—'}</td>
         </tr>"""
 
@@ -1759,19 +1948,32 @@ def write_html_report(ctx: ScanState) -> Path:
           <td class='detail-cell'>{res.notes[:80] if res.notes else '—'}</td>
         </tr>"""
 
-    # Build port rows
+    # Build port rows with attack hints
     port_rows = ""
     for p in sorted(ctx.open_port_details, key=lambda x: x.get("port", 0)):
-        risk_cls = p["risk"].lower()
+        risk_cls  = p["risk"].lower()
+        atk_hints = get_attacks(p["name"] + " " + p["desc"], p.get("raw", ""))
         port_rows += f"""
         <tr>
           <td><span class='port-num'>{p['port']}</span></td>
           <td><span class='badge b-{risk_cls}'>{p['risk']}</span></td>
           <td><strong>{p['name']}</strong></td>
-          <td>{p['desc']}</td>
+          <td>{p['desc']}{atk_hints}</td>
         </tr>"""
     if not port_rows:
         port_rows = "<tr><td colspan='4' class='empty-row'>No open ports detected or Nmap was not run.</td></tr>"
+
+    # Build subdomain list for inline iframe
+    sub_lines = ctx.read("subdomains.txt").strip().splitlines()
+    sub_iframe_rows = ""
+    for line in sub_lines[:200]:
+        parts = line.split()
+        sub   = parts[0] if parts else line.strip()
+        ip    = parts[1] if len(parts) > 1 else "(unresolved)"
+        ip_cls = "color:#22d3ee" if ip != "(unresolved)" else "color:#64748b"
+        sub_iframe_rows += f"<div class='si-row'><span class='si-sub'>{sub}</span><span class='si-ip' style='{ip_cls}'>{ip}</span></div>"
+    if not sub_iframe_rows:
+        sub_iframe_rows = "<div style='color:#64748b;padding:12px'>No subdomains recorded.</div>"
 
     # Build highlights
     highlight_items = ""
@@ -1821,7 +2023,7 @@ def write_html_report(ctx: ScanState) -> Path:
   }}
   *{{box-sizing:border-box;margin:0;padding:0}}
   body{{background:var(--bg0);color:var(--text);font-family:'Courier New',Courier,monospace;
-        font-size:13px;line-height:1.6;overflow-x:hidden}}
+        font-size:13px;line-height:1.6;overflow-x:hidden;cursor:default}}
 
   /* ── Animated matrix background ── */
   body::before{{content:'';position:fixed;top:0;left:0;width:100%;height:100%;
@@ -1832,33 +2034,36 @@ def write_html_report(ctx: ScanState) -> Path:
 
   .container{{max-width:1400px;margin:0 auto;padding:20px;position:relative;z-index:1}}
 
-  /* ── Banner ── */
+  /* ── Banner with animated travelling border ── */
+  @property --angle {{syntax:'<angle>';initial-value:0deg;inherits:false}}
+  @keyframes border-spin{{to{{--angle:360deg}}}}
   .banner{{
+    position:relative;border-radius:14px;padding:2px;
+    background:conic-gradient(from var(--angle),var(--accent),var(--cyan),var(--magenta),transparent,transparent,var(--accent));
+    animation:border-spin 4s linear infinite;
+    margin-bottom:24px;
+  }}
+  .banner-inner{{
     background:linear-gradient(135deg,#050510 0%,#0a0522 50%,#050510 100%);
-    border:1px solid rgba(167,139,250,.3);border-radius:12px;
-    padding:32px;margin-bottom:24px;text-align:center;
-    box-shadow:var(--glow-purple),inset 0 1px 0 rgba(255,255,255,.05);
+    border-radius:12px;padding:32px;text-align:center;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.05);
     position:relative;overflow:hidden
   }}
-  .banner::before{{
-    content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  .banner-inner::before{{
+    content:'';position:absolute;top:0;left:-100%;right:0;height:2px;width:60%;
     background:linear-gradient(90deg,transparent,var(--accent),var(--cyan),var(--magenta),transparent);
     animation:scanline 3s linear infinite
   }}
-  @keyframes scanline{{0%{{left:-100%}}100%{{left:100%}}}}
-  .banner::after{{
-    content:'';position:absolute;bottom:0;left:0;right:0;height:1px;
-    background:linear-gradient(90deg,transparent,rgba(167,139,250,.5),transparent)
-  }}
-  .ascii-art{{
-    font-size:12px;line-height:1.2;color:var(--green);
-    text-shadow:0 0 10px rgba(16,185,129,.8),0 0 20px rgba(16,185,129,.4);
+  @keyframes scanline{{0%{{left:-60%}}100%{{left:100%}}}}
+
+  /* ── Snake SVG graphic ── */
+  .snake-wrap{{display:flex;justify-content:center;margin-bottom:12px}}
+  .snake-wrap svg{{filter:drop-shadow(0 0 8px rgba(16,185,129,.5))}}
+
+  .venom-ascii{{
+    font-size:11px;line-height:1.25;color:var(--magenta);
+    text-shadow:0 0 8px rgba(232,121,249,.5);
     white-space:pre;display:inline-block;margin-bottom:8px
-  }}
-  .venom-snake{{
-    font-size:11px;line-height:1.3;color:var(--magenta);
-    text-shadow:0 0 8px rgba(232,121,249,.6);
-    white-space:pre;display:inline-block;margin:8px 0
   }}
   .banner-title{{color:var(--accent);font-size:18px;font-weight:bold;
                  letter-spacing:4px;text-shadow:var(--glow-purple);margin:8px 0}}
@@ -1868,8 +2073,10 @@ def write_html_report(ctx: ScanState) -> Path:
     border:1px solid var(--accent);border-radius:6px;
     padding:6px 20px;margin:12px 0;color:var(--cyan);
     font-size:15px;letter-spacing:2px;
-    box-shadow:var(--glow-cyan)
+    box-shadow:var(--glow-cyan);text-decoration:none;
+    transition:background .2s,box-shadow .2s
   }}
+  .banner-target:hover{{background:rgba(167,139,250,.2);box-shadow:0 0 30px rgba(34,211,238,.5)}}
 
   /* ── Grid layout ── */
   .grid-2{{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}}
@@ -1880,8 +2087,8 @@ def write_html_report(ctx: ScanState) -> Path:
 
   /* ── Cards ── */
   .card{{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:16px;
-         transition:border-color .3s,box-shadow .3s}}
-  .card:hover{{border-color:rgba(167,139,250,.4);box-shadow:0 0 15px rgba(167,139,250,.1)}}
+         transition:border-color .3s,box-shadow .3s,transform .2s}}
+  .card:hover{{border-color:rgba(167,139,250,.5);box-shadow:0 0 20px rgba(167,139,250,.15);transform:translateY(-2px)}}
   .card .label{{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:4px}}
   .card .value{{color:var(--cyan);font-size:14px;font-weight:bold;word-break:break-all}}
 
@@ -1899,10 +2106,10 @@ def write_html_report(ctx: ScanState) -> Path:
   /* ── Vuln cards ── */
   .vuln-card{{
     border-radius:10px;padding:20px;text-align:center;
-    cursor:default;transition:transform .2s,box-shadow .3s;
+    cursor:pointer;transition:transform .2s,box-shadow .3s;
     position:relative;overflow:hidden
   }}
-  .vuln-card:hover{{transform:translateY(-3px)}}
+  .vuln-card:hover{{transform:translateY(-4px)}}
   .vuln-card .count{{font-size:42px;font-weight:bold;line-height:1;font-family:monospace}}
   .vuln-card .name{{font-size:11px;text-transform:uppercase;letter-spacing:2px;margin-top:8px;opacity:.85}}
   .vuln-card .pulse{{
@@ -1921,6 +2128,20 @@ def write_html_report(ctx: ScanState) -> Path:
   .vc-low .pulse{{background:var(--low)}}
   .vc-info{{background:var(--bg3);border:2px solid var(--muted);color:var(--muted)}}
   .vc-info .pulse{{background:var(--muted)}}
+
+  /* ── Severity bar chart ── */
+  .sev-chart{{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:20px;margin-bottom:16px}}
+  .sev-chart-title{{color:var(--accent);font-size:11px;text-transform:uppercase;letter-spacing:2px;margin-bottom:16px}}
+  .sev-bar-row{{display:flex;align-items:center;gap:12px;margin-bottom:10px}}
+  .sev-bar-label{{width:80px;font-size:11px;color:var(--muted);text-align:right;flex-shrink:0}}
+  .sev-bar-track{{flex:1;height:16px;background:var(--bg3);border-radius:8px;overflow:hidden}}
+  .sev-bar-fill{{height:100%;border-radius:8px;transition:width 1.2s cubic-bezier(.22,.61,.36,1);width:0}}
+  .sev-bar-count{{width:36px;font-size:12px;font-weight:bold;flex-shrink:0}}
+  .fill-critical{{background:linear-gradient(90deg,#7f1d1d,var(--critical));box-shadow:0 0 8px rgba(239,68,68,.4)}}
+  .fill-high    {{background:linear-gradient(90deg,#78350f,var(--high))}}
+  .fill-medium  {{background:linear-gradient(90deg,#0c4a6e,var(--medium))}}
+  .fill-low     {{background:linear-gradient(90deg,#1e3a8a,var(--low))}}
+  .fill-info    {{background:var(--muted)}}
 
   /* ── Risk badge ── */
   .risk-badge{{
@@ -1965,6 +2186,12 @@ def write_html_report(ctx: ScanState) -> Path:
                border:1px solid rgba(34,211,238,.3);border-radius:4px;
                padding:1px 5px;font-size:11px;margin-left:4px}}
 
+  /* ── Attack tags ── */
+  .attack-list{{margin-top:5px;display:flex;flex-wrap:wrap;gap:4px}}
+  .atk-tag{{display:inline-block;background:rgba(239,68,68,.08);color:#fca5a5;
+             border:1px solid rgba(239,68,68,.25);border-radius:4px;
+             padding:1px 7px;font-size:10px;letter-spacing:.3px}}
+
   /* ── Mini progress bar ── */
   .mini-bar-wrap{{height:4px;background:var(--bg3);border-radius:2px;
                   width:80px;display:inline-block;vertical-align:middle;margin-right:6px}}
@@ -1991,12 +2218,31 @@ def write_html_report(ctx: ScanState) -> Path:
   .stat-grid{{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}}
   .stat-item{{background:var(--bg2);border:1px solid var(--border);border-radius:8px;
               padding:12px 18px;flex:1;min-width:100px;text-align:center;
-              transition:border-color .3s}}
-  .stat-item:hover{{border-color:rgba(34,211,238,.4)}}
+              cursor:default;transition:border-color .3s,transform .2s}}
+  .stat-item:hover{{border-color:rgba(34,211,238,.4);transform:translateY(-2px)}}
   .stat-item .sv{{color:var(--cyan);font-size:26px;font-weight:bold;line-height:1;
                   text-shadow:var(--glow-cyan)}}
   .stat-item .sl{{color:var(--muted);font-size:10px;text-transform:uppercase;
                   letter-spacing:1.5px;margin-top:4px}}
+  .stat-clickable{{cursor:pointer}}
+
+  /* ── Subdomain inline panel ── */
+  .sub-panel{{display:none;background:var(--bg2);border:1px solid var(--accent);
+              border-radius:8px;padding:0;margin-top:12px;overflow:hidden;
+              animation:fadeIn .3s ease}}
+  .sub-panel.open{{display:block}}
+  @keyframes fadeIn{{from{{opacity:0;transform:translateY(-8px)}}to{{opacity:1;transform:translateY(0)}}}}
+  .sub-panel-head{{background:linear-gradient(90deg,rgba(167,139,250,.15),transparent);
+                   padding:10px 16px;display:flex;justify-content:space-between;align-items:center;
+                   border-bottom:1px solid var(--border)}}
+  .sub-panel-head span{{color:var(--accent);font-size:11px;text-transform:uppercase;letter-spacing:2px}}
+  .sub-panel-body{{max-height:320px;overflow-y:auto;padding:8px 0}}
+  .si-row{{display:flex;justify-content:space-between;padding:5px 16px;
+           border-bottom:1px solid rgba(30,30,53,.5);font-size:12px;
+           transition:background .15s}}
+  .si-row:hover{{background:rgba(167,139,250,.05)}}
+  .si-sub{{color:var(--text)}}
+  .si-ip {{font-family:monospace;font-size:11px}}
 
   /* ── Tools ── */
   .tool-badge{{display:inline-block;background:rgba(245,158,11,.1);color:var(--high);
@@ -2016,11 +2262,20 @@ def write_html_report(ctx: ScanState) -> Path:
     background:var(--bg3);border:1px solid var(--border);border-radius:6px;
     padding:5px 14px;cursor:pointer;color:var(--muted);font-size:11px;
     font-family:inherit;letter-spacing:1px;text-transform:uppercase;
-    transition:all .2s
+    transition:all .25s;position:relative;overflow:hidden;
   }}
+  .filter-btn::after{{
+    content:'';position:absolute;top:50%;left:50%;width:0;height:0;
+    background:rgba(167,139,250,.3);border-radius:50%;
+    transform:translate(-50%,-50%);transition:width .4s ease,height .4s ease,opacity .4s ease;
+    opacity:0;
+  }}
+  .filter-btn:active::after{{width:200px;height:200px;opacity:1;transition:0s}}
   .filter-btn:hover,.filter-btn.active{{
-    background:rgba(167,139,250,.15);border-color:var(--accent);color:var(--accent)
+    background:rgba(167,139,250,.15);border-color:var(--accent);color:var(--accent);
+    transform:translateY(-1px);box-shadow:0 4px 12px rgba(167,139,250,.2)
   }}
+  .filter-btn:active{{transform:translateY(0px);box-shadow:none}}
   .filter-btn.f-critical:hover,.filter-btn.f-critical.active{{
     background:rgba(239,68,68,.15);border-color:var(--critical);color:var(--critical)
   }}
@@ -2033,123 +2288,259 @@ def write_html_report(ctx: ScanState) -> Path:
   ::-webkit-scrollbar-track{{background:var(--bg1)}}
   ::-webkit-scrollbar-thumb{{background:var(--accent);border-radius:3px}}
 
-  /* ── Footer ── */
-  footer{{text-align:center;color:var(--muted);font-size:11px;margin-top:32px;
-          padding:20px;border-top:1px solid var(--border)}}
-  footer .quote{{color:var(--accent);font-style:italic;margin-top:8px;font-size:12px}}
-
-  /* ── Scan timeline ── */
+  /* ── Scan progress ── */
   .scan-progress{{background:var(--bg2);border:1px solid var(--border);border-radius:8px;
                   padding:16px;margin-bottom:16px}}
   .progress-bar{{height:6px;background:var(--bg3);border-radius:3px;overflow:hidden;margin-top:8px}}
   .progress-fill{{height:100%;background:linear-gradient(90deg,var(--green),var(--cyan),var(--accent));
                   border-radius:3px;width:100%}}
 
+  /* ── Keep in touch ── */
+  .contact-card{{
+    background:linear-gradient(135deg,rgba(167,139,250,.08),rgba(34,211,238,.05));
+    border:1px solid rgba(167,139,250,.3);border-radius:12px;padding:28px;
+    text-align:center;margin:24px 0;position:relative;overflow:hidden
+  }}
+  .contact-card::before{{
+    content:'';position:absolute;inset:0;
+    background:radial-gradient(ellipse at 50% 0%,rgba(167,139,250,.12),transparent 70%);
+    pointer-events:none
+  }}
+  .contact-title{{color:var(--accent);font-size:16px;font-weight:bold;
+                  letter-spacing:3px;margin-bottom:8px}}
+  .contact-sub{{color:var(--muted);font-size:11px;letter-spacing:1px;margin-bottom:20px}}
+  .contact-links{{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}}
+  .contact-link{{
+    display:inline-flex;align-items:center;gap:6px;padding:8px 20px;
+    border:1px solid rgba(167,139,250,.4);border-radius:8px;color:var(--accent);
+    font-size:12px;text-decoration:none;background:rgba(167,139,250,.08);
+    transition:all .25s;letter-spacing:.5px
+  }}
+  .contact-link:hover{{background:rgba(167,139,250,.2);border-color:var(--accent);
+                       box-shadow:0 0 16px rgba(167,139,250,.3);transform:translateY(-2px)}}
+
+  /* ── Scroll-reveal ── */
+  .reveal{{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}}
+  .reveal.visible{{opacity:1;transform:translateY(0)}}
+
+  /* ── Footer ── */
+  footer{{
+    text-align:center;color:var(--muted);font-size:11px;margin-top:32px;
+    padding:24px;border-radius:12px;position:relative;
+    background:linear-gradient(135deg,#050510,#0a0522,#050510);
+    border:1px solid rgba(167,139,250,.2);
+  }}
+  footer .quote{{color:var(--accent);font-style:italic;margin-top:8px;font-size:12px}}
+
   /* ── Tooltip ── */
-  [title]{{cursor:help;border-bottom:1px dashed rgba(167,139,250,.4)}}
+  [title]{{cursor:help}}
+  .ip-link{{color:var(--cyan);text-decoration:none;border-bottom:1px dashed rgba(34,211,238,.4);
+             transition:border-color .2s}}
+  .ip-link:hover{{border-color:var(--cyan)}}
 </style>
 </head>
 <body>
 <div class="container">
 
 <!-- ═══════════════════════ BANNER ═══════════════════════ -->
-<div class="banner">
-  <pre class="ascii-art">
-   ██╗   ██╗███████╗███╗   ██╗ ██████╗ ███╗   ███╗
-   ██║   ██║██╔════╝████╗  ██║██╔═══██╗████╗ ████║
-   ██║   ██║█████╗  ██╔██╗ ██║██║   ██║██╔████╔██║
-   ╚██╗ ██╔╝██╔══╝  ██║╚██╗██║██║   ██║██║╚██╔╝██║
-    ╚████╔╝ ███████╗██║ ╚████║╚██████╔╝██║ ╚═╝ ██║
-     ╚═══╝  ╚══════╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝     ╚═╝</pre>
-  <pre class="venom-snake">
-                     _,.----._
-               ,-'"           "'-,
-            ,-'    .-""-.        '-.
-           /   ,-'"      "'-,       \\
-          /  ,'  /\\  /\\  ___  '.     |
-         /  /   ( ☠)(☠)|VENOM|  \\    |
-        |  |    |  ☠  ☠  |    |    |
-        |  |    \\  {{v5.2}} /    |    |
-        |  |     '------'      |    |
-         \\  \\      ______      /   /
-          \\  '.             ,-'   ,'
-           '-. "'-,______,-'"  ,-'
-              '-,          _,-'"
-                 "'-,,,,,-'"
-                    | | |
-                   /   |  \\
-                  /    |   \\
-           ~~~~~~~~~~~~~~~~~~~~~~</pre>
-  <div class="banner-title">🐍 VULNERABILITY ENUMERATION & NETWORK OPERATIONS MONITOR</div>
-  <div class="banner-sub">v{VERSION} Elite Edition &nbsp;·&nbsp; KAVI Foundation &nbsp;·&nbsp; Cross-Platform VAPT</div>
-  <div class="banner-target">🎯 {ctx.target}</div>
-  <div style="color:var(--muted);font-size:11px;margin-top:8px">
-    Generated: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} &nbsp;|&nbsp;
-    Duration: {mins}m {secs}s &nbsp;|&nbsp;
-    Operator: {ctx.operator}
+<div class="banner reveal">
+  <div class="banner-inner">
+    <!-- Snake SVG graphic -->
+    <div class="snake-wrap">
+      <svg width="140" height="90" viewBox="0 0 140 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="70" cy="45" rx="54" ry="38" fill="none" stroke="#10b981" stroke-width="1.5" opacity="0.3"/>
+        <!-- Snake body coils -->
+        <path d="M20 60 Q35 80 55 70 Q75 58 85 72 Q100 88 120 72" stroke="#10b981" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M18 55 Q34 75 54 65 Q74 53 84 67 Q99 83 118 67" stroke="#10b981" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.4"/>
+        <!-- Head -->
+        <ellipse cx="122" cy="62" rx="14" ry="9" fill="#0f2b1e" stroke="#10b981" stroke-width="2"/>
+        <!-- Eyes -->
+        <circle cx="126" cy="59" r="2.5" fill="#22d3ee" opacity="0.9"/>
+        <circle cx="126" cy="59" r="1" fill="#0a0a1a"/>
+        <!-- Tongue -->
+        <path d="M136 62 L142 58 M136 62 L142 66" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/>
+        <!-- Rattle -->
+        <ellipse cx="22" cy="61" rx="6" ry="4" fill="#1a1a2e" stroke="#a78bfa" stroke-width="1.5"/>
+        <ellipse cx="14" cy="61" rx="4" ry="3" fill="#1a1a2e" stroke="#a78bfa" stroke-width="1.2"/>
+        <ellipse cx="8" cy="61" rx="3" ry="2.5" fill="#1a1a2e" stroke="#a78bfa" stroke-width="1"/>
+        <!-- Scales detail -->
+        <path d="M50 71 Q55 67 60 71" stroke="#10b981" stroke-width="1" opacity="0.5" fill="none"/>
+        <path d="M68 65 Q73 61 78 65" stroke="#10b981" stroke-width="1" opacity="0.5" fill="none"/>
+        <path d="M90 73 Q95 69 100 73" stroke="#10b981" stroke-width="1" opacity="0.5" fill="none"/>
+      </svg>
+    </div>
+    <pre class="venom-ascii">
+   ██╗   ██╗███████╗███╗   ██╗  ██████╗ ███╗   ███╗
+   ██║   ██║██╔════╝████╗  ██║ ██╔═══██╗████╗ ████║
+   ██║   ██║█████╗  ██╔██╗ ██║ ██║   ██║██╔████╔██║
+   ╚██╗ ██╔╝██╔══╝  ██║╚██╗██║ ██║   ██║██║╚██╔╝██║
+    ╚████╔╝ ███████╗██║ ╚████║ ╚██████╔╝██║ ╚═╝ ██║
+     ╚═══╝  ╚══════╝╚═╝  ╚═══╝  ╚═════╝ ╚═╝     ╚═╝</pre>
+    <div class="banner-title">🐍 VULNERABILITY ENUMERATION &amp; NETWORK OPERATIONS MONITOR</div>
+    <div class="banner-sub">Penetration Testing &amp; Recon Framework &nbsp;·&nbsp; Developed by Kavi &nbsp;·&nbsp; v{VERSION}</div>
+    <a class="banner-target" href="https://{ctx.target}" target="_blank" rel="noopener">
+      🎯 {ctx.target}
+    </a>
+    <div style="color:var(--muted);font-size:11px;margin-top:8px">
+      🖥️ Target IP:
+      <a class="ip-link" href="https://{_get_target_ip(ctx.target)}" target="_blank" rel="noopener"
+         title="Open target IP in browser">{_get_target_ip(ctx.target)}</a>
+      &nbsp;|&nbsp;
+      ⏱️ Generated: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} &nbsp;|&nbsp;
+      ⏳ Duration: {mins}m {secs}s
+    </div>
   </div>
 </div>
 
 <!-- ═══════════════════════ SCAN OVERVIEW ═══════════════════════ -->
-<div class="section">
+<div class="section reveal">
   <div class="section-title"><span class="icon">📊</span> SCAN OVERVIEW</div>
 </div>
-<div class="grid-2">
-  <div class="card"><div class="label">Target</div><div class="value">{ctx.target}</div></div>
-  <div class="card"><div class="label">Operator</div><div class="value">{ctx.operator}</div></div>
-  <div class="card"><div class="label">Output Directory</div><div class="value">{ctx.outdir}</div></div>
-  <div class="card"><div class="label">Scan Duration</div><div class="value">{mins}m {secs}s</div></div>
-  <div class="card"><div class="label">Timestamp</div><div class="value">{ctx.timestamp}</div></div>
-  <div class="card"><div class="label">Modules Executed</div><div class="value">{TOTAL_STEPS} / {TOTAL_STEPS}</div></div>
+<div class="grid-2 reveal">
+  <div class="card">
+    <div class="label">🎯 Target Domain</div>
+    <div class="value">
+      <a href="https://{ctx.target}" target="_blank" rel="noopener"
+         style="color:var(--cyan);text-decoration:none">{ctx.target}</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="label">🌐 Target IP Address</div>
+    <div class="value">
+      <a class="ip-link" href="https://{_get_target_ip(ctx.target)}" target="_blank" rel="noopener"
+         title="Visit target IP">{_get_target_ip(ctx.target)}</a>
+    </div>
+  </div>
+  <div class="card"><div class="label">📁 Output Directory</div><div class="value">{ctx.outdir}</div></div>
+  <div class="card"><div class="label">⏳ Scan Duration</div><div class="value">{mins}m {secs}s</div></div>
+  <div class="card"><div class="label">🕐 Timestamp</div><div class="value">{ctx.timestamp}</div></div>
+  <div class="card"><div class="label">⚙️ Modules Executed</div><div class="value">{TOTAL_STEPS} / {TOTAL_STEPS}</div></div>
 </div>
 
-<!-- ═══════════════════════ RECON STATS ═══════════════════════ -->
-<div class="section">
+<!-- ═══════════════════════ RECON STATISTICS ═══════════════════════ -->
+<div class="section reveal">
   <div class="section-title"><span class="icon">🔭</span> RECON STATISTICS</div>
 </div>
-<div class="stat-grid">
-  <div class="stat-item"><div class="sv">{ctx.sub_count}</div><div class="sl">Subdomains</div></div>
+<div class="stat-grid reveal">
+  <div class="stat-item stat-clickable" onclick="toggleSubPanel()" title="Click to view subdomain list">
+    <div class="sv" id="sub-count">{ctx.sub_count}</div>
+    <div class="sl">Subdomains ↓</div>
+  </div>
   <div class="stat-item"><div class="sv">{ctx.live_count}</div><div class="sl">Live Hosts</div></div>
   <div class="stat-item"><div class="sv">{ctx.open_ports}</div><div class="sl">Open Ports</div></div>
   <div class="stat-item"><div class="sv">{ctx.url_count}</div><div class="sl">Crawled URLs</div></div>
   <div class="stat-item"><div class="sv">{ctx.hist_count}</div><div class="sl">Historical URLs</div></div>
 </div>
+<!-- Inline subdomain panel -->
+<div class="sub-panel reveal" id="sub-panel">
+  <div class="sub-panel-head">
+    <span>🗺️ Subdomain List — {ctx.sub_count} discovered</span>
+    <span style="color:var(--muted);font-size:10px;cursor:pointer" onclick="toggleSubPanel()">✕ Close</span>
+  </div>
+  <div class="sub-panel-body">
+    <div style="display:flex;justify-content:space-between;padding:4px 16px 8px;
+                font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;
+                border-bottom:1px solid var(--border)">
+      <span>Subdomain</span><span>Resolved IP</span>
+    </div>
+    {sub_iframe_rows}
+  </div>
+</div>
 
 <!-- ═══════════════════════ VULNERABILITY TOTALS ═══════════════════════ -->
-<div class="section">
+<div class="section reveal">
   <div class="section-title"><span class="icon">🔴</span> VULNERABILITY TOTALS</div>
 </div>
-<div class="grid-5">
-  <div class="vuln-card vc-critical"><div class="pulse"></div>
-    <div class="count">{ctx.total_crit}</div><div class="name">☠ Critical</div>
+<div class="grid-5 reveal">
+  <div class="vuln-card vc-critical" onclick="filterFindings('critical');document.getElementById('findings-table').scrollIntoView({{behavior:'smooth'}});" title="Click to view Critical findings">
+    <div class="pulse"></div>
+    <div style="font-size:22px;margin-bottom:4px">☠️</div>
+    <div class="count">{ctx.total_crit}</div><div class="name">Critical</div>
+    <div style="font-size:9px;margin-top:6px;opacity:.6">Click to filter ↓</div>
   </div>
-  <div class="vuln-card vc-high">
-    <div class="count">{ctx.total_high}</div><div class="name">⚠ High</div>
+  <div class="vuln-card vc-high" onclick="filterFindings('high');document.getElementById('findings-table').scrollIntoView({{behavior:'smooth'}});" title="Click to view High findings">
+    <div class="pulse"></div>
+    <div style="font-size:22px;margin-bottom:4px">⚠️</div>
+    <div class="count">{ctx.total_high}</div><div class="name">High</div>
+    <div style="font-size:9px;margin-top:6px;opacity:.6">Click to filter ↓</div>
   </div>
-  <div class="vuln-card vc-medium">
-    <div class="count">{ctx.total_med}</div><div class="name">● Medium</div>
+  <div class="vuln-card vc-medium" onclick="filterFindings('medium');document.getElementById('findings-table').scrollIntoView({{behavior:'smooth'}});" title="Click to view Medium findings">
+    <div class="pulse"></div>
+    <div style="font-size:22px;margin-bottom:4px">🔶</div>
+    <div class="count">{ctx.total_med}</div><div class="name">Medium</div>
+    <div style="font-size:9px;margin-top:6px;opacity:.6">Click to filter ↓</div>
   </div>
-  <div class="vuln-card vc-low">
-    <div class="count">{ctx.total_low}</div><div class="name">· Low</div>
+  <div class="vuln-card vc-low" onclick="filterFindings('low');document.getElementById('findings-table').scrollIntoView({{behavior:'smooth'}});" title="Click to view Low findings">
+    <div class="pulse"></div>
+    <div style="font-size:22px;margin-bottom:4px">🔵</div>
+    <div class="count">{ctx.total_low}</div><div class="name">Low</div>
+    <div style="font-size:9px;margin-top:6px;opacity:.6">Click to filter ↓</div>
   </div>
-  <div class="vuln-card vc-info">
-    <div class="count">{ctx.total_info}</div><div class="name">ℹ Info</div>
+  <div class="vuln-card vc-info" onclick="filterFindings('info');document.getElementById('findings-table').scrollIntoView({{behavior:'smooth'}});" title="Click to view Info findings">
+    <div class="pulse"></div>
+    <div style="font-size:22px;margin-bottom:4px">ℹ️</div>
+    <div class="count">{ctx.total_info}</div><div class="name">Info</div>
+    <div style="font-size:9px;margin-top:6px;opacity:.6">Click to filter ↓</div>
   </div>
 </div>
-<div style="margin:16px 0;padding:12px 16px;background:var(--bg2);border:1px solid var(--border);border-radius:8px">
-  <span style="color:var(--muted);font-size:12px">Overall Risk Rating: </span>
-  <span class="risk-badge risk-{risk}">{risk}</span>
-  <span style="color:var(--muted);margin-left:16px;font-size:12px">Total: {total} findings across all modules</span>
+
+<!-- ── Overall risk rating bar ── -->
+<div class="reveal" style="margin:16px 0;padding:14px 20px;background:var(--bg2);border:1px solid var(--border);border-radius:10px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+  <span style="color:var(--muted);font-size:12px">🛡️ Overall Risk Rating:</span>
+  <span class="risk-badge risk-{risk}">
+    {"☠️ " if risk == "CRITICAL" else "⚠️ " if risk == "HIGH" else "🔶 " if risk == "MEDIUM" else "✅ "}{risk}
+  </span>
+  <span style="color:var(--muted);font-size:12px">Total: <strong style="color:var(--cyan)">{total}</strong> findings across all modules</span>
+</div>
+
+<!-- ── Severity bar chart ── -->
+<div class="sev-chart reveal">
+  <div class="sev-chart-title">📊 Severity Distribution</div>
+  <div class="sev-bar-row">
+    <span class="sev-bar-label" style="color:var(--critical)">Critical</span>
+    <div class="sev-bar-track">
+      <div class="sev-bar-fill fill-critical" data-target="{min(100, int(ctx.total_crit / max(total,1) * 100))}"></div>
+    </div>
+    <span class="sev-bar-count" style="color:var(--critical)">{ctx.total_crit}</span>
+  </div>
+  <div class="sev-bar-row">
+    <span class="sev-bar-label" style="color:var(--high)">High</span>
+    <div class="sev-bar-track">
+      <div class="sev-bar-fill fill-high" data-target="{min(100, int(ctx.total_high / max(total,1) * 100))}"></div>
+    </div>
+    <span class="sev-bar-count" style="color:var(--high)">{ctx.total_high}</span>
+  </div>
+  <div class="sev-bar-row">
+    <span class="sev-bar-label" style="color:var(--medium)">Medium</span>
+    <div class="sev-bar-track">
+      <div class="sev-bar-fill fill-medium" data-target="{min(100, int(ctx.total_med / max(total,1) * 100))}"></div>
+    </div>
+    <span class="sev-bar-count" style="color:var(--medium)">{ctx.total_med}</span>
+  </div>
+  <div class="sev-bar-row">
+    <span class="sev-bar-label" style="color:var(--low)">Low</span>
+    <div class="sev-bar-track">
+      <div class="sev-bar-fill fill-low" data-target="{min(100, int(ctx.total_low / max(total,1) * 100))}"></div>
+    </div>
+    <span class="sev-bar-count" style="color:var(--low)">{ctx.total_low}</span>
+  </div>
+  <div class="sev-bar-row">
+    <span class="sev-bar-label" style="color:var(--info)">Info</span>
+    <div class="sev-bar-track">
+      <div class="sev-bar-fill fill-info" data-target="{min(100, int(ctx.total_info / max(total,1) * 100))}"></div>
+    </div>
+    <span class="sev-bar-count" style="color:var(--info)">{ctx.total_info}</span>
+  </div>
 </div>
 
 <!-- ═══════════════════════ OPEN PORTS ═══════════════════════ -->
-<div class="section">
+<div class="section reveal">
   <div class="section-title"><span class="icon">🔭</span> OPEN PORTS — FULL DETAIL</div>
 </div>
-<div class="table-wrap">
+<div class="table-wrap reveal">
 <table>
   <thead>
-    <tr><th>PORT</th><th>RISK</th><th>SERVICE</th><th>VULNERABILITY DETAILS</th></tr>
+    <tr><th>Port</th><th>Risk</th><th>Service</th><th>Vulnerability Details &amp; Possible Attacks</th></tr>
   </thead>
   <tbody>
     {port_rows}
@@ -2158,33 +2549,29 @@ def write_html_report(ctx: ScanState) -> Path:
 </div>
 
 <!-- ═══════════════════════ KEY HIGHLIGHTS ═══════════════════════ -->
-<div class="section">
-  <div class="section-title"><span class="icon">⚡</span> KEY HIGHLIGHTS — TOP FINDINGS</div>
+<div class="section reveal">
+  <div class="section-title"><span class="icon">⚡</span> KEY HIGHLIGHTS</div>
 </div>
-<div>
+<div class="reveal">
   {highlight_items}
 </div>
 
 <!-- ═══════════════════════ ALL FINDINGS ═══════════════════════ -->
-<div class="section">
+<div class="section reveal">
   <div class="section-title"><span class="icon">☠</span> ALL FINDINGS ({total})</div>
 </div>
-<div class="filter-tabs">
+<div class="filter-tabs reveal">
   <button class="filter-btn active" onclick="filterFindings('all')">All ({total})</button>
-  <button class="filter-btn f-critical" onclick="filterFindings('critical')">
-    ☠ Critical ({ctx.total_crit})
-  </button>
-  <button class="filter-btn f-high" onclick="filterFindings('high')">
-    ⚠ High ({ctx.total_high})
-  </button>
-  <button class="filter-btn" onclick="filterFindings('medium')">● Medium ({ctx.total_med})</button>
-  <button class="filter-btn" onclick="filterFindings('low')">· Low ({ctx.total_low})</button>
-  <button class="filter-btn" onclick="filterFindings('info')">ℹ Info ({ctx.total_info})</button>
+  <button class="filter-btn f-critical" onclick="filterFindings('critical')">☠ Critical ({ctx.total_crit})</button>
+  <button class="filter-btn f-high"     onclick="filterFindings('high')">⚠ High ({ctx.total_high})</button>
+  <button class="filter-btn"            onclick="filterFindings('medium')">● Medium ({ctx.total_med})</button>
+  <button class="filter-btn"            onclick="filterFindings('low')">· Low ({ctx.total_low})</button>
+  <button class="filter-btn"            onclick="filterFindings('info')">ℹ Info ({ctx.total_info})</button>
 </div>
-<div class="table-wrap">
+<div class="table-wrap reveal">
 <table id="findings-table">
   <thead>
-    <tr><th>SEVERITY</th><th>MODULE</th><th>FINDING</th><th>DETAILS</th></tr>
+    <tr><th>Severity</th><th>Module</th><th>Finding &amp; Possible Attacks</th><th>Details</th></tr>
   </thead>
   <tbody>
     {finding_rows if finding_rows else "<tr><td colspan='4' class='empty-row'>No findings recorded.</td></tr>"}
@@ -2193,13 +2580,13 @@ def write_html_report(ctx: ScanState) -> Path:
 </div>
 
 <!-- ═══════════════════════ MODULE RESULTS ═══════════════════════ -->
-<div class="section">
-  <div class="section-title"><span class="icon">🎯</span> MODULE RESULTS — ALL 20 MODULES</div>
+<div class="section reveal">
+  <div class="section-title"><span class="icon">🎯</span> MODULE RESULTS — ALL {TOTAL_STEPS} MODULES</div>
 </div>
-<div class="table-wrap">
+<div class="table-wrap reveal">
 <table>
   <thead>
-    <tr><th>MODULE</th><th>SEVERITY</th><th>FINDINGS</th><th>TIME</th><th>COMMAND</th><th>NOTES</th></tr>
+    <tr><th>Module</th><th>Severity</th><th>Findings</th><th>Time</th><th>Command</th><th>Notes</th></tr>
   </thead>
   <tbody>
     {module_rows}
@@ -2208,10 +2595,10 @@ def write_html_report(ctx: ScanState) -> Path:
 </div>
 
 <!-- ═══════════════════════ SCAN DIAGNOSTICS ═══════════════════════ -->
-<div class="section">
+<div class="section reveal">
   <div class="section-title"><span class="icon">🔧</span> SCAN DIAGNOSTICS</div>
 </div>
-<div class="grid-2">
+<div class="grid-2 reveal">
   <div class="card">
     <div class="label">⚠ Missing Tools (Skipped)</div>
     <div style="margin-top:8px">{skipped_html}</div>
@@ -2222,28 +2609,64 @@ def write_html_report(ctx: ScanState) -> Path:
   </div>
 </div>
 
-<!-- ═══════════════════════ SCAN PROGRESS ═══════════════════════ -->
-<div class="scan-progress">
+<!-- ── Scan progress ── -->
+<div class="scan-progress reveal">
   <div style="display:flex;justify-content:space-between;align-items:center">
-    <span style="color:var(--accent);font-weight:bold">SCAN COMPLETION</span>
+    <span style="color:var(--accent);font-weight:bold">Scan Completion</span>
     <span style="color:var(--green);font-weight:bold">100% — {TOTAL_STEPS}/{TOTAL_STEPS} Modules Complete</span>
   </div>
   <div class="progress-bar"><div class="progress-fill"></div></div>
 </div>
 
+<!-- ═══════════════════════ KEEP IN TOUCH ═══════════════════════ -->
+<div class="contact-card reveal">
+  <div class="contact-title">🐍 Keep in Touch</div>
+  <div class="contact-sub">Reach out for collaboration, questions, or to report issues with VENOM</div>
+  <div class="contact-links">
+    <a class="contact-link" href="https://github.com/Kaviprabhu3412" target="_blank" rel="noopener">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02.01 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.65 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+      GitHub
+    </a>
+    <a class="contact-link" href="mailto:kavi@example.com">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      Email
+    </a>
+    <a class="contact-link" href="https://in.linkedin.com/in/kaviprabhu-ranganathan-68463a331" target="_blank" rel="noopener">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.35-1.85 3.58 0 4.24 2.36 4.24 5.43v6.31zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+      LinkedIn
+    </a>
+    <a class="contact-link" href="https://www.instagram.com/sudha_rangs/?__d=1%2B" target="_blank" rel="noopener">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.24 3H21.5l-7.19 8.22L22.75 21h-6.63l-5.18-6.77L4.6 21H1.33l7.68-8.78L1.5 3h6.8l4.68 6.12L18.24 3zm-1.15 16.17h1.85L7.05 4.87H5.07l12.02 14.3z"/></svg>
+      X / Twitter
+    </a>
+  </div>
+</div>
+
 <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
-<footer>
-  <p>🐍 <strong>VENOM v{VERSION} Elite Edition</strong> — Vulnerability Enumeration &amp; Network Operations Monitor</p>
-  <p style="margin-top:4px">Built on KAVI v3/v4 Foundation &nbsp;|&nbsp; Cross-Platform &nbsp;|&nbsp; Generated {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}</p>
-  <p class="quote">"The cobra strikes once. Strike where it hurts." — VENOM</p>
-  <p style="margin-top:8px;color:#2d2d50;font-size:10px">
-    ⚠ This report is confidential. Authorized penetration testing only.
+  <footer class="reveal">
+  <div style="font-size:20px;margin-bottom:8px">🐍</div>
+  <p><strong>VENOM</strong> — Vulnerability Enumeration &amp; Network Operations Monitor &nbsp;·&nbsp; v{VERSION}</p>
+  <p style="margin-top:6px;color:var(--accent);font-weight:bold">Developed by Kavi &nbsp;·&nbsp; For authorized use only</p>
+  <p style="margin-top:4px;color:var(--muted);font-size:10px">Generated {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}</p>
+  <p class="quote">"The snake does not announce its presence. Neither should a skilled pentester."</p>
+  <p style="margin-top:10px;color:rgba(100,116,139,.5);font-size:10px">
+    ⚠ This report is confidential. For authorized penetration testing only.
     All findings should be remediated before public deployment.
   </p>
 </footer>
 </div>
 
 <script>
+// ── Mouse glow follow effect ──
+const glow = document.createElement('div');
+glow.style.cssText = 'position:fixed;pointer-events:none;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,.06) 0%,transparent 70%);transform:translate(-50%,-50%);z-index:0;transition:opacity .3s;';
+document.body.appendChild(glow);
+document.addEventListener('mousemove', e => {{
+  glow.style.left = e.clientX + 'px';
+  glow.style.top  = e.clientY + 'px';
+}});
+
+// ── Filter findings ──
 function filterFindings(sev) {{
   const rows = document.querySelectorAll('#findings-table tbody tr');
   rows.forEach(r => {{
@@ -2256,8 +2679,55 @@ function filterFindings(sev) {{
   event.target.classList.add('active');
 }}
 
-// Animate vuln counts
+// ── Toggle subdomain inline panel ──
+function toggleSubPanel() {{
+  const panel = document.getElementById('sub-panel');
+  panel.classList.toggle('open');
+}}
+
+// ── Scroll-reveal ──
+const revealObserver = new IntersectionObserver((entries) => {{
+  entries.forEach(e => {{
+    if (e.isIntersecting) {{
+      e.target.classList.add('visible');
+      revealObserver.unobserve(e.target);
+    }}
+  }});
+}}, {{ threshold: 0.08 }});
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+// ── Finding row click → detail toast ──
+document.addEventListener('click', e => {{
+  const row = e.target.closest('#findings-table tbody tr');
+  if (!row) return;
+  const cells = row.querySelectorAll('td');
+  if (cells.length < 4) return;
+  const sev    = cells[0].textContent.trim();
+  const mod    = cells[1].textContent.trim();
+  const title  = cells[2].innerText.split('\\n')[0].trim();
+  const detail = cells[3].textContent.trim();
+  let toast = document.getElementById('venom-toast');
+  if (!toast) {{
+    toast = document.createElement('div');
+    toast.id = 'venom-toast';
+    toast.style.cssText = 'position:fixed;bottom:24px;right:24px;max-width:380px;background:#0a0a1a;border:1px solid #a78bfa;border-radius:10px;padding:16px 20px;z-index:9999;box-shadow:0 0 30px rgba(167,139,250,.3);font-family:Courier New,monospace;font-size:12px;color:#e2e8f0;transition:opacity .3s;';
+    document.body.appendChild(toast);
+  }}
+  toast.innerHTML = `
+    <div style="color:#a78bfa;font-size:10px;text-transform:uppercase;letter-spacing:2px;margin-bottom:8px">⚡ Finding Detail</div>
+    <div style="margin-bottom:4px"><span style="color:#64748b">Severity:</span> <strong>${{sev}}</strong></div>
+    <div style="margin-bottom:4px"><span style="color:#64748b">Module:</span> ${{mod}}</div>
+    <div style="margin-bottom:8px"><span style="color:#64748b">Finding:</span> ${{title}}</div>
+    ${{detail !== '—' ? `<div style="color:#94a3b8;font-size:11px;border-top:1px solid #1e1e35;padding-top:8px">${{detail}}</div>` : ''}}
+    <div style="text-align:right;margin-top:10px"><span style="color:#64748b;font-size:10px;cursor:pointer" onclick="this.closest('#venom-toast').style.opacity='0'">✕ close</span></div>
+  `;
+  toast.style.opacity = '1';
+  setTimeout(() => {{ if(toast) toast.style.opacity = '0'; }}, 7000);
+}});
+
+// ── DOMContentLoaded animations ──
 document.addEventListener('DOMContentLoaded', () => {{
+  // Count-up vuln cards
   document.querySelectorAll('.vuln-card .count').forEach(el => {{
     const target = parseInt(el.textContent) || 0;
     if (target === 0) return;
@@ -2270,7 +2740,7 @@ document.addEventListener('DOMContentLoaded', () => {{
     }}, 40);
   }});
 
-  // Animate stat items
+  // Count-up stat items
   document.querySelectorAll('.stat-item .sv').forEach(el => {{
     const target = parseInt(el.textContent) || 0;
     if (target === 0) return;
@@ -2281,6 +2751,27 @@ document.addEventListener('DOMContentLoaded', () => {{
       el.textContent = current;
       if (current >= target) clearInterval(timer);
     }}, 50);
+  }});
+
+  // Severity bar chart animation
+  setTimeout(() => {{
+    document.querySelectorAll('.sev-bar-fill').forEach(el => {{
+      const t = el.getAttribute('data-target') || '0';
+      el.style.width = t + '%';
+    }});
+  }}, 400);
+
+  // Button hover color transition per severity class
+  document.querySelectorAll('.filter-btn').forEach(btn => {{
+    btn.addEventListener('mouseover', function() {{
+      this.style.transition = 'all .25s cubic-bezier(.22,.61,.36,1)';
+    }});
+  }});
+
+  // Table row click cursor
+  document.querySelectorAll('#findings-table tbody tr').forEach(r => {{
+    r.style.cursor = 'pointer';
+    r.title = 'Click to view detail';
   }});
 }});
 </script>
@@ -2401,6 +2892,7 @@ def run_scan(target: str) -> None:
     console.print(f'   [dim italic] and sealed in a lead-lined room with armed guards." — Gene Spafford[/]')
     console.print("")
     console.print(f"   [dim]VENOM v{VERSION} — scan complete at {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}[/]")
+    console.print(f"   [dim]Developed by Kavi  ·  Authorized use only[/]")
     console.print("")
 
 # ══════════════════════════════════════════════════════════════════════════════
